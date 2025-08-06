@@ -7,6 +7,7 @@ const routes = {
   VERIFY_OTP: '/otp/verify',
   SIGNUP: '/signup',
   TASKS: '/tasks',
+  EDIT_TASK: '/tasks/edit',
 };
 
 export default routes;

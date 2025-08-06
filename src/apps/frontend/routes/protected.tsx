@@ -33,6 +33,8 @@ export const protectedRoutes = [
     path: '',
     element: <App />,
     children: [
+      // add Tasks and TaskEditForm as child elements within Dashboard
+      // rendered at routes.TASKS and route.TASK_EDIT respectively
       { path: '', element: <Dashboard /> },
       { path: '*', element: <NotFound /> },
     ],
